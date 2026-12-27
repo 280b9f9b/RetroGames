@@ -16,6 +16,33 @@
     "description": "",
     "screenshots": []
   },
+
+  {
+    "title": "The Legend of Zelda: A Link to the Past",
+    "platform": "SNES-Super Famicom",
+    "year": 1991,
+    "rating": 8.7,
+    "genres": "Action, Adventure",
+    "players": 1,
+    "core": "snes",
+    "lightgun": false,
+    "biosUrl": false,
+    "file": "https://archive.org/download/ffight/SNES/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28Europe%29.zip/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28Europe%29.sfc",
+    "engine": "4.2.3",
+    "cheats": [],
+    "cover": "https://archive.org/download/ffight/covers/Super%20Nintendo%20Entertainment%20System.zip/Super%20Nintendo%20Entertainment%20System%2FLegend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28USA%29.jpg",
+    "description": "Return to an age of magic and heroes! When an evil magician named \n      Agahnim begins kidnapping young maidens in Hyrule in a quest to break \n      the imprisoning seal on Ganon, a young boy named Link is called upon to \n      stop him. Link must venture into twisting mazes, dungeons, palaces and \n      shadowy forests as he searches for the maidens and Princess Zelda. \n      Traversing both Light and Dark Worlds, he must navigate eight dark \n      dungeons, fighting evil enemies and huge bosses. Help our hero prevent \n      Ganon and Agahnim from shattering Hyrule forever. Whether you are a \n      young knight, a heroine-in-training or a seasoned warrior, The Legend of \n      Zelda: A Link to the Past will delight!\n    This game is only playable in 2D.This classic game is part of the Virtual Console service, which brings you great games created for consoles such as NES™, Super NES™ and Game Boy™ Advance. See more Virtual Console games for Nintendo 3DS.",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/6b9/6b95d7910d73bccfcbfc6e4320a9a7bc.jpg",
+      "https://media.rawg.io/media/screenshots/4d1/4d15cc7dd7c52d91b8977cb8d2eeeee4.jpg",
+      "https://media.rawg.io/media/screenshots/356/3562bd0826e570e38654ab3c7db2bb15.jpg",
+      "https://media.rawg.io/media/screenshots/0a4/0a44cffe293f45d0afadf5374f2699f7.jpg",
+      "https://media.rawg.io/media/screenshots/72e/72edd98f79c53067e61e72a465ee8566.jpg",
+      "https://media.rawg.io/media/screenshots/333/333fae9eb69f9f56639f0de9ac0315ee.jpg"
+    ]
+  },
+
+  
   {
     "title": "Altered Beast (USA, Europe)",
     "platform": "Sega Mega Drive",
