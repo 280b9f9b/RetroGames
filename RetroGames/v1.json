@@ -249,5 +249,21 @@
       "https://media.rawg.io/media/screenshots/e7e/e7ee8f888eb16af3d462fe1a6991e2b0.jpg",
       "https://media.rawg.io/media/screenshots/fa4/fa4061ad49242e9789fdd29941c2d7fa.jpg"
     ]
+  }  {
+    "title": "Metal Slug Advance",
+    "platform": "Game Boy Advance",
+    "year": 2004,
+    "rating": 8.8,
+    "genres": "Action Shooter",
+    "players": 1,
+    "core": "gba",
+    "lightgun": false,
+    "biosUrl": false,
+    "file": "https://archive.org/download/ffight/Game%20Boy%20Advance/1755%20-%20Metal%20Slug%20Advance%20%28U%29%28Independent%29.zip/1755%20-%20Metal%20Slug%20Advance%20%28U%29%28Independent%29.gba",
+    "engine": "https://cdn.emulatorjs.org/4.2.3/",
+    "cheats": [],
+    "cover": "https://m.media-amazon.com/images/M/MV5BNDA1MzhlMGItMzRlYy00ZDRmLTg4MzgtNGQzOWNkYTBjNDc3XkEyXkFqcGc@._V1_.jpg",
+    "description": "",
+    "screenshots": []
   }
 ]
