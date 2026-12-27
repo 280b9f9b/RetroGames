@@ -16,28 +16,239 @@
     "description": "",
     "screenshots": []
   },
+,
   {
-    "title": "Altered Beast (1988)",
-    "platform": "Sega Master System",
+    "title": "Altered Beast (USA, Europe)",
+    "platform": "Sega Mega Drive",
     "year": 1988,
-    "rating": 6.8,
-    "genres": "Action, Arcade",
+    "rating": 6.5,
+    "genres": "Action, Beat ’em up",
     "players": 2,
-    "core": "segaMS",
+    "core": "segaMD",
     "lightgun": false,
     "biosUrl": false,
-    "file": "https://archive.org/download/ffight/Sega%20Master%20System/Altered%20Beast%20%28USA%2C%20Europe%29.7z/Altered%20Beast%20%28USA%2C%20Europe%29.sms",
+    "file": "https://archive.org/download/ffight/Sega%20Mega%20Drive/Altered%20Beast%20%28USA,%20Europe%29.7z/Altered%20Beast%20%28USA,%20Europe%29.md",
+    "engine": "https://cdn.emulatorjs.org/3.1.5/",
+    "cheats": [
+      [
+        "1 Hit Kill Boss Neff",
+        "A2WT-AA3R"
+      ],
+      [
+        "1 Hit Kill Boss Neff",
+        "FFE365:0000"
+      ],
+      [
+        "Almost Invulnerable",
+        "H20A-AA42"
+      ],
+      [
+        "Always flash",
+        "AA0A-AA3C"
+      ],
+      [
+        "Cannot Be Hurt",
+        "AJWA-APGR"
+      ],
+      [
+        "Can't be hurt",
+        "AEWA-AAN8"
+      ],
+      [
+        "Can't be hurt",
+        "D6WA-AAGT"
+      ],
+      [
+        "Fast Movement (Glitchy Character)",
+        "ABBT-AAZT"
+      ],
+      [
+        "First spirit ball transforms you into an Altered Beast",
+        "PA5T-BNT2"
+      ],
+      [
+        "Get hurt and you flash for a sec",
+        "RE1A-AATE"
+      ],
+      [
+        "Get hurt to change and flash for a sec",
+        "SE1A-AATE"
+      ],
+      [
+        "Hard mode",
+        "MBGA-AAYR"
+      ],
+      [
+        "Infinite Energy",
+        "AJWA-AA8Y"
+      ],
+      [
+        "Infinite Energy",
+        "FFCF10:0C00"
+      ],
+      [
+        "Infinite Health (Player 1)",
+        "FFCF10:000C"
+      ],
+      [
+        "Infinite Health (Player 2)",
+        "FFCF50:007F"
+      ],
+      [
+        "Infinite Lives (Player 1)",
+        "FFB120:0003"
+      ],
+      [
+        "Infinite Lives (Player 2)",
+        "FFB126:0003"
+      ],
+      [
+        "Infinite Lives",
+        "AJ1T-AA5L"
+      ],
+      [
+        "Infinite Lives",
+        "FFB120:030C"
+      ],
+      [
+        "Infinite lives",
+        "FT1T-AA5L"
+      ],
+      [
+        "Invincibility (Can Lose Health But Cannot Be Touched)",
+        "H20A-AA42"
+      ],
+      [
+        "Invincibility (Player 1)",
+        "FFD034:0080"
+      ],
+      [
+        "Invincibility (Player 2)",
+        "FFD074:0080"
+      ],
+      [
+        "Invincibility",
+        "FFCF03:0000"
+      ],
+      [
+        "Invincibility",
+        "FFD002:0002"
+      ],
+      [
+        "Invincibility",
+        "RYWA-A6V8"
+      ],
+      [
+        "Invincible",
+        "ATWT-A07G"
+      ],
+      [
+        "Makes Aggar easier to defeat",
+        "AEFA-AABW"
+      ],
+      [
+        "Makes Crocodile Worm easier to defeat",
+        "AYMT-AAHN"
+      ],
+      [
+        "Makes most enemies easier to defeat",
+        "HTWT-B6KG"
+      ],
+      [
+        "Makes Neff easier to defeat",
+        "A2TA-AAGC"
+      ],
+      [
+        "MASTER CODE--MUST BE ENTERED",
+        "DCXA-AA22"
+      ],
+      [
+        "Most Altered Beast attacks are more powerful against bosses.",
+        "AA9A-ALPG"
+      ],
+      [
+        "Most Altered Beast punches are more powerful against bosses",
+        "AA9A-ALN8"
+      ],
+      [
+        "One hit kill for enemys",
+        "AVVA-AAEG"
+      ],
+      [
+        "Protection against enemy hits (no power lost from power gauge)",
+        "ATWA-AA8R"
+      ],
+      [
+        "Push Down And The B Button To Transform",
+        "MA5A-AAFT"
+      ],
+      [
+        "Set Power Up Modifier (Player 1)",
+        "FFD02A:0000"
+      ],
+      [
+        "Set Power Up Modifier (Player 2)",
+        "FFD06A:0000"
+      ],
+      [
+        "Skip Opening Credit Screens",
+        "AC7A-AA9R"
+      ],
+      [
+        "Stage Select",
+        "FFFE14:0000"
+      ],
+      [
+        "Start with 1 life",
+        "BWXA-ACCT"
+      ],
+      [
+        "Start with 5 lives",
+        "BWXA-ALCT"
+      ],
+      [
+        "Transform In Beast Right Now",
+        "DT2T-AN5W"
+      ],
+      [
+        "Untouchable (Alternate) ",
+        "RYWA-A6TW+RYVT-A60G"
+      ],
+      [
+        "Untouchable",
+        "9AWA-APPC+KAWA-AEAA"
+      ],
+      [
+        "You Die One Time",
+        "AJWA-AAGT"
+      ]
+    ],
+    "cover": "https://archive.org/download/ffight/covers/Sega%20Mega%20Drive.zip/Sega%20Mega%20Drive%2FAltered%20Beast%20%28USA%2C%20Europe%29.jpg",
+    "description": "",
+    "screenshots": []
+  },
+  {
+    "title": "Mario Kart 64 (1996)",
+    "platform": "Nintendo 64",
+    "year": 1996,
+    "rating": 8.7,
+    "genres": "Racing",
+    "players": 4,
+    "core": "n64",
+    "lightgun": false,
+    "biosUrl": false,
+    "file": "https://archive.org/download/ffight/Nintendo%2064/Mario%20Kart%2064%20%28USA%29.zip/Mario%20Kart%2064%20%28USA%29.n64",
     "engine": "https://cdn.emulatorjs.org/3.1.5/",
     "cheats": [],
-    "cover": "https://archive.org/download/ffight/covers/Sega%20Master%20System.zip/Sega%20Master%20System%2FAltered%20Beast%20%28USA%2C%20Europe%29.jpg",
-    "description": "Altered Beast is a 1988 beat 'em up arcade game developed and manufactured by Sega. The game is set in Ancient Greece, and follows a centurion who is resurrected by Zeus to rescue his daughter Athena. In order to save his daughter, Zeus transforms the centurion into beasts with the use of power-ups. After its initial arcade release, it was ported to several home video game consoles and home computers, including the Mega Drive/Genesis, for which it was a pack-in game.",
+    "cover": "https://archive.org/download/ffight/covers/Nintendo%2064.zip/Nintendo%2064%2FMario%20Kart%2064%20%28USA%29.jpg",
+    "description": "Mario Kart 64 (マリオカート64, Mario Kāto Rokujūyon) is a kart racing video game developed and published by Nintendo for the Nintendo 64 video game console. It was the successor to Super Mario Kart for the Super Nintendo Entertainment System, and is the second game in the Mario Kart series. It was released first in Japan on December 14, 1996, and in North America and Europe in 1997. It was later released as a Virtual Console game for the Wii and Wii U in 2007 and 2016, respectively.\nChanges from the original include the move to polygon-based true 3D computer graphics for track design, and the inclusion of four-player support. Players take control of characters from the Mario franchise, who race around a variety of tracks with items that can either harm opponents or aid the user. The move to three-dimensional graphics allowed for track features not possible with the original game's Mode 7 graphics, such as changes in elevation, bridges, walls, and pits. However, the characters and items remained 2D pre-rendered sprites.",
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/89c/89c5e20286c442ebb83d326903f40475.jpg",
-      "https://media.rawg.io/media/screenshots/c2d/c2d6665efac07128110754f40cf4ced0.jpg",
-      "https://media.rawg.io/media/screenshots/e15/e1524e8197630dee0f00f04abe90a54c.jpg",
-      "https://media.rawg.io/media/screenshots/67b/67b602844c1687d7bec8570fef089625.jpg",
-      "https://media.rawg.io/media/screenshots/3fb/3fb033544ce8aec28b4361948825f17a.jpg",
-      "https://media.rawg.io/media/screenshots/88d/88d2d4249f74ab7b34e74da64fc493d6.jpg"
+      "https://media.rawg.io/media/screenshots/259/25964136095abacc87a40b5c28a1f63d.jpg",
+      "https://media.rawg.io/media/screenshots/679/679368db7c6d44e1ad569f7d3d403ee8.jpg",
+      "https://media.rawg.io/media/screenshots/736/7367572618df634bc8d6cde65003fe66.jpg",
+      "https://media.rawg.io/media/screenshots/3dc/3dcb841699f4a65982cdd069d4bac185.jpg",
+      "https://media.rawg.io/media/screenshots/e7e/e7ee8f888eb16af3d462fe1a6991e2b0.jpg",
+      "https://media.rawg.io/media/screenshots/fa4/fa4061ad49242e9789fdd29941c2d7fa.jpg"
     ]
   }
 ]
