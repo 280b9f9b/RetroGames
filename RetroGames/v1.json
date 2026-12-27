@@ -23,11 +23,11 @@
     "rating": 6.5,
     "genres": "Action, Beat ’em up",
     "players": 2,
-    "core": "genesis_plus_gx",
+    "core": "segaMD",
     
     "lightgun": false,
     "biosUrl": false,
-    "file": "https://archive.org/download/ffight/Sega%20Mega%20Drive/Altered%20Beast%20%28USA,%20Europe%29.7z",
+    "file": "https://archive.org/download/ffight/Sega%20Mega%20Drive/Aladdin%20%28USA%29.7z/Aladdin%20%28USA%29.md",
     "engine": "https://cdn.emulatorjs.org/3.1.5/",
     "cheats": [],
     "cover": "https://archive.org/download/ffight/covers/Sega%20Mega%20Drive.zip/Sega%20Mega%20Drive%2FAltered%20Beast%20%28USA%2C%20Europe%29.jpg",
