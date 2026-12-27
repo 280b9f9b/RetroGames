@@ -1,0 +1,43 @@
+[
+  {
+    "title": "1942 (Japan, USA)",
+    "platform": "NES-Famicom",
+    "year": 1985,
+    "rating": "",
+    "genres": "Action",
+    "players": 2,
+    "core": "nes",
+    "lightgun": false,
+    "biosUrl": false,
+    "file": "https://archive.org/download/ffight/NES-Famicom/1942%20%28Japan%2C%20USA%29.7z/1942%20%28Japan%2C%20USA%29.nes",
+    "engine": "https://cdn.emulatorjs.org/3.1.5/",
+    "cheats": [],
+    "cover": "https://archive.org/download/ffight/covers/Nintendo%20Entertainment%20System.zip/Nintendo%20Entertainment%20System%2F1942%20%28Japan%2C%20USA%29.jpg",
+    "description": "",
+    "screenshots": []
+  },
+  {
+    "title": "Altered Beast (1988)",
+    "platform": "Sega Master System",
+    "year": 1988,
+    "rating": 6.8,
+    "genres": "Action, Arcade",
+    "players": 2,
+    "core": "segaMS",
+    "lightgun": false,
+    "biosUrl": false,
+    "file": "https://archive.org/download/ffight/Sega%20Master%20System/Altered%20Beast%20%28USA%2C%20Europe%29.7z/Altered%20Beast%20%28USA%2C%20Europe%29.sms",
+    "engine": "https://cdn.emulatorjs.org/3.1.5/",
+    "cheats": [],
+    "cover": "https://archive.org/download/ffight/covers/Sega%20Master%20System.zip/Sega%20Master%20System%2FAltered%20Beast%20%28USA%2C%20Europe%29.jpg",
+    "description": "Altered Beast is a 1988 beat 'em up arcade game developed and manufactured by Sega. The game is set in Ancient Greece, and follows a centurion who is resurrected by Zeus to rescue his daughter Athena. In order to save his daughter, Zeus transforms the centurion into beasts with the use of power-ups. After its initial arcade release, it was ported to several home video game consoles and home computers, including the Mega Drive/Genesis, for which it was a pack-in game.",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/89c/89c5e20286c442ebb83d326903f40475.jpg",
+      "https://media.rawg.io/media/screenshots/c2d/c2d6665efac07128110754f40cf4ced0.jpg",
+      "https://media.rawg.io/media/screenshots/e15/e1524e8197630dee0f00f04abe90a54c.jpg",
+      "https://media.rawg.io/media/screenshots/67b/67b602844c1687d7bec8570fef089625.jpg",
+      "https://media.rawg.io/media/screenshots/3fb/3fb033544ce8aec28b4361948825f17a.jpg",
+      "https://media.rawg.io/media/screenshots/88d/88d2d4249f74ab7b34e74da64fc493d6.jpg"
+    ]
+  }
+]
