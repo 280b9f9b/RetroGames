@@ -236,7 +236,7 @@
     "core": "n64",
     "lightgun": false,
     "biosUrl": false,
-    "file": "https://archive.org/download/ffight/Nintendo%2064/Mario%20Kart%2064%20%28USA%29.zip/Mario%20Kart%2064%20%28USA%29.n64",
+    "file": "https://archive.org/download/ffight/Nintendo%2064/Mario%20Kart%2064%20%28USA%29.zip",
     "engine": "https://cdn.emulatorjs.org/3.1.5/",
     "cheats": [],
     "cover": "https://archive.org/download/ffight/covers/Nintendo%2064.zip/Nintendo%2064%2FMario%20Kart%2064%20%28USA%29.jpg",
@@ -248,27 +248,6 @@
       "https://media.rawg.io/media/screenshots/3dc/3dcb841699f4a65982cdd069d4bac185.jpg",
       "https://media.rawg.io/media/screenshots/e7e/e7ee8f888eb16af3d462fe1a6991e2b0.jpg",
       "https://media.rawg.io/media/screenshots/fa4/fa4061ad49242e9789fdd29941c2d7fa.jpg"
-    ]
-  },
-  {
-    "title": "Metal Slug 5 (JAMMA PCB) (SNK Playmore 2003)",
-    "platform": "Arcade",
-    "year": 2003,
-    "rating": 7.5,
-    "genres": "Arcade",
-    "players": 1,
-    "core": "arcade",
-    "lightgun": false,
-    "biosUrl": "https://archive.org/download/ffight/Arcade/neogeo.7z/neogeo.zip",
-    "file": "https://archive.org/download/ffight/Arcade/ms5pcb.7z/ms5pcb.zip",
-    "engine": "https://cdn.emulatorjs.org/4.0.2/",
-    "cheats": [],
-    "cover": "https://archive.org/download/ffight/covers/Arcade.zip/Arcade%2Fmslug5.jpg",
-    "description": "Metal Slug 5 is a run and gun video game for the Neo-Geo console/arcade platform created by SNK Playmore. It was released in 2003 for the MVS arcade platform, is the fifth game in the Metal Slug series, and was one of the last games for the Neo Geo system. The game was developed by Noise Factory/SNK Playmore, after Korean company Mega Enterprise had directed Metal Slug 4.\n\nThe biggest difference from previous titles is the addition of the slide move, which allows the player to evade and maneuver in a new fashion. Unlike its predecessor Metal Slug 4, which reused many of the backgrounds from the previous games, Metal Slug 5 incorporates a wealth of new environments and backgrounds and features a more Heavy metal influenced soundtrack.\n\nIt was later ported to Microsoft Xbox in Japan and North America only (not compatible with Xbox 360) and Sony PlayStation 2 as a stand-alone game in Japan and Europe, and along with Metal Slug 4 as a compilation in North America and South Korea. It was also ported to Microsoft Windows for a Korean release. A port was also released on Nintendo Switch in 2018.",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/c1e/c1e9bd5222d40d7287908bfbfdc86b92.jpg",
-      "https://media.rawg.io/media/screenshots/325/325a825c498bd544e5f2fbe1069527cf.jpg",
-      "https://media.rawg.io/media/screenshots/633/6334882482c86e4a37254dcae9a82e89.jpg"
     ]
   }
 ]
